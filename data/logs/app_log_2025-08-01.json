@@ -1,0 +1,20 @@
+[
+  {
+    "timestamp": "2025-08-01T08:45:00",
+    "level": "INFO",
+    "message": "User logged in",
+    "user_id": 123
+  },
+  {
+    "timestamp": "2025-08-01T08:47:15",
+    "level": "ERROR",
+    "message": "Database connection failed",
+    "user_id": 456
+  },
+  {
+    "timestamp": "2025-08-01T08:50:30",
+    "level": "INFO",
+    "message": "File uploaded",
+    "user_id": 789
+  }
+]
